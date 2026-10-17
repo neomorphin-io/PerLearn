@@ -1,6 +1,6 @@
-# PeriLearn ✨ (Platform Pembelajaran Interaktif Keliling Bangun Datar)
+# PeriLearn  (Platform Pembelajaran Interaktif Keliling Bangun Datar)
 
-> Platform web edukasi interaktif berbasis Single Page Application (SPA) React yang dirancang khusus untuk membantu siswa SD/SMP memahami konsep keliling bangun datar dengan gaya visual, animasi, dan warna ceria ala **Blooket**.
+> Platform web edukasi interaktif berbasis Single Page Application (SPA) React yang dirancang khusus untuk membantu siswa SD/SMP memahami konsep keliling bangun datar dengan gaya visual, animasi, dan warna ceria .
 
 ---
 
