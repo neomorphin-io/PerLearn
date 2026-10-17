@@ -1,0 +1,62 @@
+/** @type {import('tailwindcss').Config} */
+export default {
+  content: [
+    "./index.html",
+    "./src/**/*.{js,ts,jsx,tsx}",
+  ],
+  theme: {
+    extend: {
+      colors: {
+        travelogue: {
+          bg: "#ebebe6",
+          canvasBg: "#ffffff",
+          stripeOrange: "#f97316",
+          stripeYellow: "#facc15",
+          stripeCyan: "#22d3ee",
+          stripePink: "#f43f5e",
+          inkBlack: "#111827",
+          paperDark: "#deded8",
+        },
+        polypad: {
+          blue: "#1a73e8",
+          darkBlue: "#1557b0",
+          lightBlue: "#e8f0fe",
+          peach: "#fce7d2",
+          lightPeach: "#fff4e6",
+          darkPeach: "#9a3412",
+          canvas: "#ffffff",
+          bg: "#f8fafc",
+          surface: "#ffffff",
+          border: "#e2e8f0",
+          borderDark: "#cbd5e1",
+          slate: "#0f172a",
+          dark: "#1e293b",
+          muted: "#64748b",
+          subtle: "#94a3b8",
+          geomBlue: "#0284c7",
+          geomGreen: "#10b981",
+          geomAmber: "#f59e0b",
+          geomRose: "#f43f5e",
+          geomPurple: "#8b5cf6",
+          geomCyan: "#06b6d4",
+          geomOrange: "#ea580c",
+          geomTeal: "#14b8a6",
+        },
+      },
+      fontFamily: {
+        poster: ['Bebas Neue', 'Impact', 'Arial Black', 'sans-serif'],
+        hand: ['Patrick Hand', 'Comic Sans MS', 'cursive'],
+        sans: ['Plus Jakarta Sans', 'Fredoka', 'Nunito', 'sans-serif'],
+        fredoka: ['Fredoka', 'Plus Jakarta Sans', 'sans-serif'],
+      },
+      boxShadow: {
+        'poly-sm': '0 1px 3px 0 rgba(0, 0, 0, 0.05), 0 1px 2px -1px rgba(0, 0, 0, 0.05)',
+        'poly-card': '0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -2px rgba(0, 0, 0, 0.05)',
+        'comic-card': '4px 4px 0px #111827',
+        'comic-btn': '3px 3px 0px #111827',
+        'comic-btn-active': '1px 1px 0px #111827',
+      },
+    },
+  },
+  plugins: [],
+}
