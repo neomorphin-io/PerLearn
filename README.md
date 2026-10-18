@@ -4,7 +4,7 @@
 
 ---
 
-## 🌟 Fitur Utama & Kepatuhan SRS (Software Requirements Specification)
+## 🌟 Fitur Utama 
 
 ### 1. FR-01: Modul Kalkulator & Kanvas Interaktif (`<ShapeCanvas/>`)
 - **7 Bangun Datar Lengkap**: Persegi, Persegi Panjang, Segitiga (Sama Sisi, Siku-siku, Sama Kaki), Lingkaran, Trapesium, Belah Ketupat, dan Layang-layang.
@@ -35,66 +35,4 @@
 
 ---
 
-## 🚀 Panduan Menjalankan Proyek
 
-### Prasyarat
-- Node.js (v18+)
-- npm (v9+)
-
-### Langkah Instalasi & Menjalankan
-```bash
-# 1. Masuk ke direktori proyek
-cd "d:/ANTIGRAVITY/PROJECT TES/PerLearn"
-
-# 2. Instal dependensi (jika belum)
-npm install
-
-# 3. Jalankan server pengembangan lokal (Vite)
-npm run dev
-
-# 4. Buka di browser
-# http://localhost:5173
-```
-
-### Build Produksi
-```bash
-npm run build
-```
-Hasil build produksi yang optimal akan berada di direktori `dist/`.
-
----
-
-## 📂 Struktur Arsitektur Komponen
-
-```
-src/
-├── audio/
-│   └── soundEffects.js         # Web Audio API Synthesizer (Pops, Chimes, Fanfare)
-├── components/
-│   ├── canvas/
-│   │   ├── BlookCompanion.jsx  # Maskot interaktif & balon dialog
-│   │   ├── DigitalRuler.jsx    # SVG Penggaris presisi skala cm/mm
-│   │   └── ShapeCanvas.jsx     # Inline SVG Engine 2D & Unfolding ke 1D
-│   ├── controls/
-│   │   ├── ControlPanel.jsx    # Slider dimensi, preset & tombol Bedah
-│   │   └── FormulaBreakdown.jsx# Rumus matematika dengan warna segmen
-│   ├── encyclopedia/
-│   │   └── EncyclopediaModule.jsx # Katalog 7 bangun datar & rumus
-│   ├── explorer/
-│   │   └── InteractiveModule.jsx  # Wadah utama kanvas & kontrol
-│   ├── layout/
-│   │   ├── AppLayout.jsx       # Layout utama & state navigasi tab
-│   │   └── Navbar.jsx          # Header gaya Blooket, koin, level & suara
-│   ├── quiz/
-│   │   ├── MysteryChestModal.jsx # Peti hadiah dengan konfeti & koin
-│   │   └── QuizModule.jsx      # Engine kuis 3 level & tombol 4 warna
-│   └── teacher/
-│       └── TeacherModule.jsx   # Mode demonstrasi & panduan pendidik
-├── data/
-│   ├── blooksData.jsx          # Data maskot Blooket & SVG muka
-│   ├── quizQuestions.js        # Bank soal Level 1, 2, dan 3
-│   └── shapesData.js           # Konfigurasi geometri 7 bangun datar
-├── App.jsx
-├── index.css                   # Custom 3D button utility & dot grid Blooket
-└── main.jsx
-```
